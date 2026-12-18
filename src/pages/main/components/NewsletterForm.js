@@ -6,7 +6,6 @@ export function NewsletterForm() {
         <div class="bg-green-900 px-10 pt-5 pb-10 space-y-5 rounded-md">
           <h3>
             <span class="text-yellow-500">Subscribe</span> to our newsletter
-            Subscribe
           </h3>
           <div class="w-full mx-auto">
             <div class="flex flex-col sm:flex-row gap-2">

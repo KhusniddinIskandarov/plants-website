@@ -11,15 +11,7 @@ export async function initScrollReveal() {
     easing: 'cubic-bezier(0.4, 0, 0.2, 1)'
   })
 
-  sr.reveal('.footer__icon, .footer__content, .copy__right', {
-    origin: 'top',
-    distance: '40px',
-    duration: 800,
-    delay: 100,
-    viewFactor: 0
-  })
-
-  sr.reveal('.review__leaf, .footer__floral', {
+  sr.reveal('.review__leaf', {
     origin: 'left',
     delay: 150,
     viewFactor: 0
@@ -29,8 +21,7 @@ export async function initScrollReveal() {
     .about__top,
     .popular__top,
     .review__top,
-    .review__swiper,
-    .newsletter__form
+    .review__swiper
   `, { viewFactor: 0 })
 
   sr.reveal('.service__card, .popular__card', {
