@@ -1,12 +1,13 @@
 import './styles/main.css'
 
-import '@fontsource/jost/400.css'
-import '@fontsource/jost/700.css'
-import '@fontsource/lobster/400.css'
+import '@fontsource/jost/latin-400.css'
+import '@fontsource/jost/latin-700.css'
+import '@fontsource/lobster/latin-400.css'
 
-import '@fortawesome/fontawesome-free/css/all.min.css'
-import 'remixicon/fonts/remixicon.css'
+import './styles/icons.css'
 
+import { initNewsletter } from './pages/main/components/NewsletterForm'
+import { initDemoCart } from './modules/demoCart'
 import { MainLayout } from './layouts/MainLayout'
 import { initNavbarController } from './modules/navbarController'
 import { initScrollHeader } from './modules/scrollHeader'
@@ -25,6 +26,8 @@ function initApp() {
 
   app.innerHTML = MainLayout()
 
+  initDemoCart()
+  initNewsletter()
   initNavbarController()
   initScrollHeader()
   initActiveLink()

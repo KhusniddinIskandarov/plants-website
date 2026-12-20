@@ -1,0 +1,76 @@
+/* Only the Remix Icon SVGs used by this site. Keep the existing ri-* classes. */
+i[class^='ri-']::before {
+  content: '';
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  /* Vite also emits -webkit-mask for older WebKit browsers. */
+  /* eslint-disable-next-line css/use-baseline */
+  mask: var(--icon, none) center / contain no-repeat;
+}
+
+.ri-arrow-up-line {
+  --icon: url('remixicon/icons/Arrows/arrow-up-line.svg');
+}
+.ri-check-line {
+  --icon: url('remixicon/icons/System/check-line.svg');
+}
+.ri-close-large-line {
+  --icon: url('remixicon/icons/System/close-large-line.svg');
+}
+.ri-customer-service-line {
+  --icon: url('remixicon/icons/Business/customer-service-line.svg');
+}
+.ri-double-quotes-r {
+  --icon: url('remixicon/icons/Editor/double-quotes-r.svg');
+}
+.ri-flower-line {
+  --icon: url('remixicon/icons/Others/flower-line.svg');
+}
+.ri-github-fill {
+  --icon: url('remixicon/icons/Logos/github-fill.svg');
+}
+.ri-instagram-line {
+  --icon: url('remixicon/icons/Logos/instagram-line.svg');
+}
+.ri-leaf-fill {
+  --icon: url('remixicon/icons/Others/leaf-fill.svg');
+}
+.ri-leaf-line {
+  --icon: url('remixicon/icons/Others/leaf-line.svg');
+}
+.ri-linkedin-fill {
+  --icon: url('remixicon/icons/Logos/linkedin-fill.svg');
+}
+.ri-menu-4-line {
+  --icon: url('remixicon/icons/System/menu-4-line.svg');
+}
+.ri-money-dollar-circle-line {
+  --icon: url('remixicon/icons/Finance/money-dollar-circle-line.svg');
+}
+.ri-plant-line {
+  --icon: url('remixicon/icons/Others/plant-line.svg');
+}
+.ri-send-plane-2-fill {
+  --icon: url('remixicon/icons/Business/send-plane-2-fill.svg');
+}
+.ri-shopping-cart-fill {
+  --icon: url('remixicon/icons/Finance/shopping-cart-fill.svg');
+}
+.ri-star-fill {
+  --icon: url('remixicon/icons/System/star-fill.svg');
+}
+.ri-star-half-fill {
+  --icon: url('remixicon/icons/System/star-half-fill.svg');
+}
+.ri-star-line {
+  --icon: url('remixicon/icons/System/star-line.svg');
+}
+.ri-telegram-line {
+  --icon: url('remixicon/icons/Logos/telegram-line.svg');
+}
+.ri-truck-line {
+  --icon: url('remixicon/icons/Map/truck-line.svg');
+}
