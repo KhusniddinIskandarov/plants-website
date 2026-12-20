@@ -8,7 +8,7 @@ export default function AboutSection() {
       <div class="about__leaf absolute -top-8 -right-12 opacity-50">
         <img
           src="${leaf3}"
-          alt="leaf_image"
+          alt=""
           class="w-40 md:w-52 xl:w-64"
           width="256"
           height="256"
@@ -19,7 +19,7 @@ export default function AboutSection() {
         <h2 class="title">About Us</h2>
         <p class="text-max-w-2xl">Follow instruction for more</p>
       </div>
-      <div class="container mx-auto space-y-10 xl:space-y-0 p-8">
+      <div class="container mx-auto space-y-10 xl:space-y-0 p-4 sm:p-8">
         ${AboutItem(plant1, 'Organic garden plant', "Make your <span class='text-yellow-500'> organic </span> <br /> garden", false, 1)}
         ${AboutItem(plant2, 'Growing plant', "Come with us <br /> <span class='text-yellow-500'> grow up </span> your plant", true, 2)}
       </div>
@@ -34,7 +34,7 @@ function AboutItem(image, alt, title, reverse, index) {
         <img
           src="${image}"
           alt="${alt}"
-          class="w-full sm:2/3 lg:w-full xl:w-2/3 mx-auto"
+          class="w-full sm:w-2/3 lg:w-full xl:w-2/3 mx-auto"
           width="600"
           height="600"
           loading="lazy"
