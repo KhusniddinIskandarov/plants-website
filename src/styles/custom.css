@@ -37,18 +37,16 @@ h3 {
   @apply text-yellow-500;
 }
 
-/* hotfix/navbar-styles */
-.show-menu {
+#nav-menu.show-menu {
   left: 0;
 }
 
-#nav-menu::-webkit-scrollbar {
-  display: none;
+#navbar :is(button, .nav-link):focus-visible {
+  @apply outline-2 outline-offset-4 outline-yellow-500 rounded-sm;
 }
 
-#nav-menu {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+html:has(#nav-menu.show-menu) {
+  overflow: hidden;
 }
 
 /* button */
@@ -130,7 +128,8 @@ h3 {
 .footer-reveal {
   opacity: 0;
   transform: translateY(-32px);
-  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+  transition:
+    opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
     transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
   will-change: opacity, transform;
 }
@@ -145,5 +144,46 @@ h3 {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+}
+
+/* Keyboard navigation and motion preferences */
+:where(a, button, input):focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 4px;
+}
+
+#review .swiper-pagination {
+  position: static;
+  margin-top: 1rem;
+}
+
+#review .swiper-pagination-bullet {
+  cursor: pointer;
+  margin: 6px;
+  opacity: 0.65;
+}
+
+#review .swiper-pagination-bullet-active {
+  opacity: 1;
+  box-shadow: 0 0 0 2px white;
+}
+
+.footer-reveal:focus-within,
+.popular__card:focus-within,
+.review__swiper:focus-within {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
   }
 }

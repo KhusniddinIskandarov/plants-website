@@ -12,7 +12,7 @@ export default function ReviewSection() {
       <div class="review__leaf absolute -top-8 -left-12 opacity-50">
         <img
           src="${leaf4}"
-          alt="leaf_image"
+          alt=""
           class="w-40 md:w-56 xl:w-64"
           width="256"
           height="256"
@@ -22,12 +22,13 @@ export default function ReviewSection() {
 
       <!-- Section header -->
       <div class="review__top flex flex-col items-center gap-3 text-center mb-10 md:mb-15">
-        <h2 class="title">Customer Review</h2>
-        <p class="text-max-w-2xl">Follow instruction for more</p>
+        <h2 class="title">Customer Reviews</h2>
+        <p class="max-w-2xl px-5 text-center">Use the left and right arrow keys to browse reviews.</p>
       </div>
 
       <!-- Review cards swiper -->
-      <div class="review__swiper container mx-auto px-8">
+      <div class="review__swiper container mx-auto px-4 sm:px-6 lg:px-8" role="region" aria-roledescription="carousel" aria-label="Customer reviews">
+        <button type="button" data-rotation hidden class="btn text-green-950 mx-auto block focus-visible:outline-yellow-400 mb-4 cursor-pointer">Pause reviews</button>
         <div class="swiper py-12">
           <ul class="swiper-wrapper">
             ${ReviewCard(review1)}
@@ -45,7 +46,7 @@ export default function ReviewSection() {
 function ReviewCard(image) {
   return `
     <li class="swiper-slide">
-      <div class="flex flex-col gap-5 bg-green-900 rounded-md p-6">
+      <div class="flex flex-col gap-5 bg-green-900 rounded-md p-4 sm:p-6">
         <p class="font-[Lobster]">
           Lorem ipsum dolor sit amet consectetur adipisicing elit.
           Similique culpa ut amet voluptas asperiores alias sed consequatur.
@@ -54,7 +55,7 @@ function ReviewCard(image) {
           <!-- Avatar image with lazy load -->
           <img
             src="${image}"
-            alt="review_image"
+            alt=""
             class="w-14 h-14 rounded-full"
             width="56"
             height="56"
@@ -64,7 +65,7 @@ function ReviewCard(image) {
             <p class="text-yellow-500 uppercase text-xl">John Doe</p>
             <p class="text-lg">Designer</p>
           </div>
-          <i class="ri-double-quotes-r text-4xl ml-auto"></i>
+          <i aria-hidden="true" class="ri-double-quotes-r text-2xl sm:text-4xl ml-auto"></i>
         </div>
       </div>
     </li>

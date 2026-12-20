@@ -4,62 +4,85 @@
     <!-- Basic Meta -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <link
+      rel="preload"
+      as="image"
+      fetchpriority="high"
+      imagesrcset="/src/assets/images/home-480.webp 480w, /src/assets/images/home-720.webp 720w, /src/assets/images/home-1080.webp 1080w"
+      imagesizes="(max-width: 639px) calc(100vw - 64px), (max-width: 1023px) 384px, (max-width: 1279px) 470px, (max-width: 1535px) 598px, 720px"
+    />
 
     <!-- Title -->
-    <title>Plants Website | Portfolio Project</title>
+    <title>IndoorPlants | Find the Right Houseplant for Your Home</title>
 
     <!-- SEO Meta -->
     <meta
       name="description"
-      content="Modern plants-themed portfolio website built with Vite and TailwindCSS."
-    />
-    <meta
-      name="keywords"
-      content="plants, portfolio, frontend, tailwindcss, vite"
+      content="Explore indoor plants for your home, from Boston ferns to peace lilies. Browse four popular houseplants and try the demo cart in this portfolio project."
     />
     <meta name="author" content="Khusniddin Iskandarov" />
     <meta name="robots" content="index, follow" />
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://khusniddin-plants-website.vercel.app" />
+    <link
+      rel="canonical"
+      href="https://khusniddin-plants-website.vercel.app/"
+    />
 
     <!-- Theme Color -->
     <meta name="theme-color" content="#052e16" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Plants Website Portfolio" />
+    <meta
+      property="og:title"
+      content="IndoorPlants | Find the Right Houseplant for Your Home"
+    />
     <meta
       property="og:description"
-      content="A modern plants-themed portfolio project built with Vite and TailwindCSS."
+      content="Explore indoor plants for your home, from Boston ferns to peace lilies. Browse four popular houseplants and try the demo cart in this portfolio project."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://khusniddin-plants-website.vercel.app"
+      content="https://khusniddin-plants-website.vercel.app/"
     />
     <meta
       property="og:image"
-      content="https://khusniddin-plants-website.vercel.app/preview.png"
+      content="https://khusniddin-plants-website.vercel.app/indoor-plants.jpg"
     />
+    <meta
+      property="og:image:alt"
+      content="IndoorPlants home page featuring a leafy green houseplant in a pot"
+    />
+    <meta property="og:image:width" content="500" />
+    <meta property="og:image:height" content="262" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:site_name" content="Plants Website" />
+    <meta property="og:site_name" content="IndoorPlants" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Plants Website Portfolio" />
+    <meta
+      name="twitter:title"
+      content="IndoorPlants | Find the Right Houseplant for Your Home"
+    />
     <meta
       name="twitter:description"
-      content="A modern plants-themed portfolio project."
+      content="Explore indoor plants for your home, from Boston ferns to peace lilies. Browse four popular houseplants and try the demo cart in this portfolio project."
     />
     <meta
       name="twitter:image"
-      content="https://khusniddin-plants-website.vercel.app/preview.png"
+      content="https://khusniddin-plants-website.vercel.app/indoor-plants.jpg"
+    />
+
+    <meta
+      name="twitter:image:alt"
+      content="IndoorPlants home page featuring a leafy green houseplant in a pot"
     />
 
     <!-- Favicon -->
-    <link rel="icon" href="./public/favicon.ico" type="image/x-icon" />
-    <link rel="apple-touch-icon" href="./public/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   </head>
   <body>
     <div id="app"></div>
