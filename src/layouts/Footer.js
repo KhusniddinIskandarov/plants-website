@@ -10,10 +10,10 @@ import { ScrollUp } from '../components/ui/ScrollUp.js'
 
 export function Footer() {
   return `
-    <footer class="bg-yellow-100 text-green-950 px-4 pt-20 pb-10 md:pt-28 relative">
+    <footer class="bg-yellow-100 text-green-950 px-4 pb-10 [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-green-950 relative">
       ${NewsletterForm()}
       ${SocialIcons()}
-      <div class="footer__content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 text-center md:text-start">
+      <div class="footer__content container mx-auto grid grid-cols-1 sm:grid-cols-2 min-[76rem]:grid-cols-4 gap-8 text-center md:text-start">
         ${FooterLogo()}
         ${FooterLinks()}
         ${ContactInfo()}

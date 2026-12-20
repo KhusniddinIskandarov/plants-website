@@ -1,23 +1,21 @@
 export function FooterLinks() {
   return `
-    <div>
-      <p class="mb-5 font-bold text-xl">Quick Link</p>
-      <div class="flex flex-col gap-1">
-        <a href="#">Plants</a>
-        <a href="#">Flowers</a>
-        <a href="#">Gerdening</a>
-        <a href="#">Seeds</a>
-        <a href="#">Shipping</a>
+    <nav aria-labelledby="quick-links">
+      <h2 id="quick-links" class="mb-5 font-bold text-xl">Quick Links</h2>
+      <div class="flex flex-col gap-1 items-center md:items-start">
+        <a href="#hero">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#popular">Popular Plants</a>
+        <a href="#review">Customer Reviews</a>
       </div>
-    </div>
+    </nav>
     <div>
-      <p class="mb-5 font-bold text-xl">Popular Services</p>
-      <div class="flex flex-col gap-1">
-        <a href="#">Tree Planting</a>
-        <a href="#">Grass Cutting</a>
-        <a href="#">Weeds Control</a>
-        <a href="#">Project</a>
-      </div>
+      <h2 class="mb-5 font-bold text-xl">Popular Services</h2>
+      <ul class="space-y-1">
+        <li>Tree Planting</li>
+        <li>Grass Cutting</li>
+        <li>Weed Control</li>
+      </ul>
     </div>
   `
 }

@@ -2,16 +2,10 @@ import { SocialNetworks } from '../ui/SocialNetworks'
 
 export function SocialIcons() {
   return `
-    <div class="footer__icon container mx-auto p-8 mt-16 mb-10">
-      <div class="border-b border-green-500 relative">
-          <div
-            class="absolute top-0 transform -translate-y-1/2 left-0 right-0 w-max mx-auto"
-          >
-            <div class="bg-yellow-100">
-            ${SocialNetworks()}
-          </div>
-        </div>
-      </div>
-    </div>
+    <nav aria-label="Social media" class="footer__icon container mx-auto flex items-center justify-center gap-4 my-10">
+      <span class="flex-1 border-b border-green-500"></span>
+      ${SocialNetworks()}
+      <span class="flex-1 border-b border-green-500"></span>
+    </nav>
   `
 }
