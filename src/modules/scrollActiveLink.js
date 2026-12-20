@@ -1,22 +1,32 @@
-/*~~~~~~~~~~~~~~~ SCROLL SECTIONS ACTIVE LINK ~~~~~~~~~~~~~~~*/
 export function initActiveLink() {
-  const sections = document.querySelectorAll('section')
-  const navLinks = document.querySelectorAll('.nav-link')
+  const header = document.getElementById('navbar')
+  if (!header) return
 
-  window.addEventListener('scroll', () => {
-    let current = 'home'
-    sections.forEach((section) => {
-      const sectionTop = section.offsetTop
-      if (window.scrollY >= sectionTop - 60) {
-        current = section.getAttribute('id')
-      }
-    })
+  const links = [...header.querySelectorAll('.nav-link')]
+  const targets = links.map((link) =>
+    document.getElementById(link.hash.slice(1))
+  )
+  let current
 
-    navLinks.forEach((item) => {
-      item.classList.remove('active')
-      if (item.href.includes(current)) {
-        item.classList.add('active')
-      }
-    })
-  })
+  function update() {
+    // Allow for small layout shifts while fonts and images load.
+    const edge = header.offsetHeight + 16
+    const index = targets.findLastIndex(
+      (section) => section && section.getBoundingClientRect().top <= edge
+    )
+    const next = links[Math.max(0, index)]
+    if (!next || current === next) return
+
+    for (const link of links) {
+      link.classList.toggle('active', link === next)
+      if (link === next) link.setAttribute('aria-current', 'location')
+      else link.removeAttribute('aria-current')
+    }
+    current = next
+  }
+
+  update()
+  window.addEventListener('scroll', update, { passive: true })
+  window.addEventListener('resize', update)
+  window.addEventListener('load', update)
 }

@@ -1,6 +1,8 @@
 function initFooterReveal() {
   const footerElements = Array.from(
-    document.querySelectorAll('.footer__icon, .footer__content, .copy__right, .footer__floral')
+    document.querySelectorAll(
+      '.footer__icon, .footer__content, .copy__right, .footer__floral'
+    )
   )
   if (!footerElements.length) return
 
@@ -38,7 +40,8 @@ function initFooterReveal() {
 
   const checkBottomFallback = () => {
     const nearBottom =
-      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 120
+      window.innerHeight + window.scrollY >=
+      document.documentElement.scrollHeight - 120
     if (nearBottom) {
       showAll()
       observer.disconnect()
@@ -51,10 +54,13 @@ function initFooterReveal() {
 }
 
 export async function initScrollReveal() {
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+  if (motion.matches) return
   initFooterReveal()
 
   const ScrollReveal = (await import('scrollreveal')).default
 
+  if (motion.matches) return
   const sr = ScrollReveal({
     origin: 'top',
     distance: '40px',
@@ -71,12 +77,15 @@ export async function initScrollReveal() {
     viewFactor: 0
   })
 
-  sr.reveal(`
+  sr.reveal(
+    `
     .about__top,
     .popular__top,
     .review__top,
     .review__swiper
-  `, { viewFactor: 0 })
+  `,
+    { viewFactor: 0 }
+  )
 
   sr.reveal('.service__card, .popular__card', {
     interval: 60,
@@ -112,4 +121,6 @@ export async function initScrollReveal() {
       viewFactor: 0
     }
   )
+
+  motion.addEventListener('change', () => sr.destroy(), { once: true })
 }
